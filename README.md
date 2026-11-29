@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/DINESH-7S/DINESH-7S/main/assets/banner-dhruv.svg" alt="DHRUV: bilingual polar-science archive with page-cited answers" width="100%">
+
 # DHRUV · Polar Knowledge Repository for India
 
 **Smart India Hackathon 2026 · Problem statement SIH26063**
